@@ -1,0 +1,19 @@
+numb1 = float(input("enter the first number"))
+numb2 = float(input("enter the second number"))
+operation = input("please choose operation(+,-,*,/): ")
+
+match operation:
+    case '+':
+           print(numb1 + numb2)
+
+    case '-':
+           print(numb1 - numb2)       
+
+    case '*':
+           print(numb1 * numb2)
+
+    case '/':
+           print(numb1 / numb2)
+
+    case_:
+            print("invalid operation")
